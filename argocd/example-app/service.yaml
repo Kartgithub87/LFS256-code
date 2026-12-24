@@ -10,4 +10,4 @@ spec:
   ports:
     - port: 3000
       targetPort: 80
-      nodePort: 31000 # Optional: Kubernetes will choose a port if this is omitted
+      nodePort: 32000 # Optional: Kubernetes will choose a port if this is omitted
